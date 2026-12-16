@@ -16,6 +16,7 @@ eval_report.json
 .DS_Store
 
 # Frontend
+node_modules/
 frontend/node_modules/
 frontend/dist/
 
