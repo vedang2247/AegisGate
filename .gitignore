@@ -1,0 +1,23 @@
+# Python & tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets & local artifacts
+.env
+.env.*
+!.env.example
+eval_report.json
+.DS_Store
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Editor local state
+.vscode/
